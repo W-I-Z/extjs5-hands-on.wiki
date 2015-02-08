@@ -64,11 +64,9 @@ OKボタンをクリックします。
 これでライブラリが登録されました。
 名前が`Action`とソースファイルのファイル名になっていて分かりにくいので、`ExtJS5.1`と変更します。
 
-![](https://www.evernote.com/shard/s15/sh/0f020a25-ad6a-497c-b76e-5d29d24e0c81/bfad3125e19eada066101e91cd827896/deep/0/Choose-Modules.png)
+![](https://www.evernote.com/shard/s15/sh/ee3344fa-d8a8-4f61-84cb-4a621520d12f/ff05df75411ec99cfb6796f546404f0e/deep/0/Project-Structure.png)
 
 最後にOKボタンを押してプロジェクトの設定を保存します。
-
-![](https://www.evernote.com/shard/s15/sh/59e8f232-3d01-4eff-9a76-3e6224ab1eb6/c18dcbaa6e0d8f57215291cf76a16a3b/deep/0/Project-Structure.png)
 
 ここまででOKかと思いきや、JavaScriptライブラリの場合はどのディレクトリで、プロジェクトで登録したライブラリを使うかを設定する必要があります。
 
